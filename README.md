@@ -283,7 +283,7 @@ every artifact recorded in the corresponding `summary.json`.
 
 ```bash
 # in a Kaggle notebook with GPU T4x2:
-git clone https://github.com/kartik-pareek-ai/FragileRefusal.git
+git clone https://github.com/kartikkparik/FragileRefusal.git
 cd FragileRefusal
 pip install -r requirements.txt
 # data/ splits ship inside the repo — no upload needed.
@@ -375,7 +375,7 @@ python scripts/smoke_mechanistic.py    # end-to-end mechanistic smoke test
             Tokenization and Refusal Circuit Collapse in Code-Mixed Hinglish},
   author = {Pareek, Kartik},
   year   = {2026},
-  howpublished = {\url{https://github.com/kartik-pareek-ai/FragileRefusal}}
+  howpublished = {\url{https://github.com/kartikkparik/FragileRefusal}}
 }
 ```
 

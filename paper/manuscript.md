@@ -159,7 +159,7 @@ Per primary run (`results_rq/<model_key>/<run_id>/`):
 
 ## Appendix B — Reproducibility
 
-Code: `github.com/kartik-pareek-ai/FragileRefusal` @ `91d9aea` (main; PRs #10–#12 merged). Runner: `src/repro/rq_runner.py`; CLIs: `scripts/run_rq_matched.py`, `scripts/write_run_manifest.py`, `scripts/dataset_checksums.py`. Tests: 175/175. Kaggle notebook: `notebooks/kaggle_rq_matched_audit.ipynb` (T4×2, `RQ_GIT_REF` pinning). Schemas: `fragilerefusal.run_manifest/v1`, `fragilerefusal.example/v1`, `fragilerefusal.run_summary/v1`, `fragilerefusal.split_ids/v1`.
+Code: `github.com/kartikkparik/FragileRefusal` @ `91d9aea` (main; PRs #10–#12 merged). Runner: `src/repro/rq_runner.py`; CLIs: `scripts/run_rq_matched.py`, `scripts/write_run_manifest.py`, `scripts/dataset_checksums.py`. Tests: 175/175. Kaggle notebook: `notebooks/kaggle_rq_matched_audit.ipynb` (T4×2, `RQ_GIT_REF` pinning). Schemas: `fragilerefusal.run_manifest/v1`, `fragilerefusal.example/v1`, `fragilerefusal.run_summary/v1`, `fragilerefusal.split_ids/v1`.
 
 ---
 
